@@ -4,9 +4,8 @@
 
 **Applications Windows natives et développement web**
 
-Développeur autodidacte basé en France, je conçois des applications utiles en m'intéressant autant à leur architecture, leurs données et leurs tests qu'à leur interface.
-
-Projet de poursuite d'études en informatique
+Développeur autodidacte en France. J'écris des applications Windows légères en Rust et des sites web en TypeScript.
+Je prépare le bac en candidat libre, avant des études d'informatique.
 
 [Projets](#projets) · [Contributions](#contributions-open-source) · [Compétences](#compétences) · [Parcours](#parcours) · [English](#english)
 
@@ -15,6 +14,19 @@ Projet de poursuite d'études en informatique
 ---
 
 ## Projets
+
+### [Orbit : tout-en-un pour Windows 11](https://github.com/carlxwj/orbit-rust)
+
+Application native en Rust qui affiche l'état du PC en direct, réinstalle ses applis après un formatage, règle Windows et le répare. Un seul fichier `.exe`, sans installation.
+
+[![Accueil d'Orbit, avec des données de démonstration](https://raw.githubusercontent.com/carlxwj/orbit-rust/main/docs/accueil.png)](https://github.com/carlxwj/orbit-rust)
+
+- **Mesures :** processeur, carte graphique, mémoire, disques et réseau. Une donnée que Windows ne fournit pas est affichée comme manquante, jamais inventée.
+- **Réglages :** 93, chacun avec son effet et son risque. L'état d'avant est noté avant chaque changement, pour pouvoir l'annuler.
+- **Technologies :** Rust, API Windows, PowerShell, tests automatisés.
+- **Origine :** réécriture d'[Orbit 2.0](https://github.com/carlxwj/orbit-windows), ma première version en Electron, React et C#. Une partie des réglages vient de projets sous licence MIT, cités dans le dépôt.
+
+[Code source](https://github.com/carlxwj/orbit-rust) · [Télécharger](https://github.com/carlxwj/orbit-rust/releases/latest) · [Tests](https://github.com/carlxwj/orbit-rust/actions/workflows/verification.yml) · [Étude de cas d'Orbit 2.0 (PDF)](https://github.com/carlxwj/orbit-windows/blob/main/docs/ETUDE_DE_CAS_TECHNIQUE_ORBIT_2.pdf)
 
 ### [Velora : client de bureau pour Discord](https://github.com/carlxwj/velora)
 
@@ -35,16 +47,6 @@ Application web collaborative et multilingue pour organiser des dépenses, prép
 - **Précision :** Kortiz ne reçoit, ne conserve et ne transfère pas d'argent.
 
 [Code source](https://github.com/carlxwj/kortiz) · [Site public](https://kortiz-de19f.web.app/) · [Tests automatisés](https://github.com/carlxwj/kortiz/actions/workflows/checks.yml) · [Étude de cas (PDF)](https://github.com/carlxwj/kortiz/blob/main/docs/ETUDE_DE_CAS_TECHNIQUE_KORTIZ.pdf)
-
-### [Orbit 2.0 : application de bureau Windows](https://github.com/carlxwj/orbit-windows)
-
-Tableau de bord natif pour explorer les informations matérielles d'un PC, les performances et les périphériques depuis une interface Electron.
-
-- **Technologies :** Electron, React, TypeScript, C# et API Windows.
-- **Enjeux techniques :** architecture desktop, communication IPC, collecte système, données indisponibles et compatibilité.
-- **État :** code et compilation Windows automatisée disponibles ; validation sur différents matériels encore en cours.
-
-[Code source](https://github.com/carlxwj/orbit-windows) · [Tests](https://github.com/carlxwj/orbit-windows/actions/workflows/checks.yml) · [Build Windows](https://github.com/carlxwj/orbit-windows/actions/workflows/windows.yml) · [Étude de cas (PDF)](https://github.com/carlxwj/orbit-windows/blob/main/docs/ETUDE_DE_CAS_TECHNIQUE_ORBIT_2.pdf)
 
 ### [Moussa Toure : portfolio d'acteur et CMS](https://github.com/carlxwj/moussa-toure-portfolio-code)
 
@@ -70,13 +72,13 @@ Remplaçant léger du logiciel Thermalright pour l'écran LCD de mon watercooler
 | --- | --- |
 | Frontend | JavaScript, TypeScript, React, HTML, CSS, Vite |
 | Backend et données | Firebase Authentication, Cloud Firestore, Cloud Functions |
-| Applications Windows | Rust, egui, Electron, C#, API système, USB |
+| Applications Windows | Rust, API Windows, egui, PowerShell, Electron, C#, USB |
 | Outils de développement | Git, GitHub, Node.js, npm |
 | Qualité | Tests automatisés, GitHub Actions, documentation, règles de sécurité |
 
 ## Parcours
 
-Je développe ces projets de manière autodidacte tout en préparant le baccalauréat général en candidat libre. Mon objectif est de poursuivre des études en informatique en France et de renforcer mes connaissances en **algorithmique, Python, structures de données et mathématiques**.
+Je prépare le baccalauréat général en candidat libre et je veux ensuite étudier l'informatique en France. En ce moment, je renforce l'algorithmique, Python, les structures de données et les mathématiques.
 
 Je privilégie des réalisations dont je peux expliquer le fonctionnement, les choix techniques et les limites. Les dépôts publics présentent le code et la documentation disponibles ; ils ne constituent pas une garantie que chaque fonctionnalité a été validée en production.
 
@@ -87,9 +89,9 @@ I am Carlos da Costa, a self-taught developer based in France, preparing for uni
 
 **Featured projects**
 
+- **[Orbit](https://github.com/carlxwj/orbit-rust):** native Windows 11 app written in Rust. It shows live hardware data, reinstalls apps after a clean install, and changes 93 Windows settings with undo.
 - **[Velora](https://github.com/carlxwj/velora):** native, unofficial Discord client for Windows, written in Rust. It is a modified version of RustCord, with a Liquid Glass theme, a new voice page and a French translation.
 - **[Kortiz](https://github.com/carlxwj/kortiz):** multilingual shared-expense tracking and group coordination platform built with JavaScript and Firebase. It does not handle money transfers.
-- **[Orbit 2.0](https://github.com/carlxwj/orbit-windows):** Windows desktop system dashboard built with Electron, React, TypeScript, and C#.
 - **[Moussa Toure CMS](https://github.com/carlxwj/moussa-toure-portfolio-code):** bilingual actor portfolio with a custom content management interface. The public code contains demo data only; original media and production content remain private.
 - **AIO Changer** (code not published): a lightweight Rust replacement for the software that drives my CPU cooler's LCD screen.
 
@@ -98,11 +100,3 @@ I also contributed the [French translation](https://github.com/Davidonchik/rusti
 My next step is to strengthen my foundations in algorithms, Python, data structures, and mathematics before studying computer science in France.
 
 </details>
-
----
-
-<div align="center">
-
-**Concevoir, comprendre, tester et améliorer.**
-
-</div>
