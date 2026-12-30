@@ -60,7 +60,7 @@ Portfolio bilingue avec interface d'administration pour gérer les projets, exp�
 
 ### AIO Changer : écran de watercooler (code non publié)
 
-Remplaçant léger du logiciel Thermalright pour l'écran LCD de mon watercooler, écrit en Rust. Les images sont converties une seule fois, puis envoyées en USB par un petit programme sans fenêtre. Sur mon PC, il utilise 0,55 % d'un cœur du processeur, contre 18 % pour le logiciel d'origine.
+Remplaçant léger du logiciel Thermalright pour l'écran LCD de mon watercooler, écrit en Rust. Les images sont converties une seule fois, puis envoyées en USB par un petit programme sans fenêtre. Sur mon PC, il utilise environ 1 % d'un cœur du processeur, contre 18 % pour le logiciel d'origine.
 
 ## Contributions open source
 
@@ -81,6 +81,8 @@ Remplaçant léger du logiciel Thermalright pour l'écran LCD de mon watercooler
 Je prépare le baccalauréat général en candidat libre et je veux ensuite étudier l'informatique en France. En ce moment, je renforce l'algorithmique, Python, les structures de données et les mathématiques.
 
 Je privilégie des réalisations dont je peux expliquer le fonctionnement, les choix techniques et les limites. Les dépôts publics présentent le code et la documentation disponibles ; ils ne constituent pas une garantie que chaque fonctionnalité a été validée en production.
+
+<a id="english"></a>
 
 <details>
 <summary><strong>English</strong></summary>
